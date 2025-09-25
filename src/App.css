@@ -1,0 +1,226 @@
+body {
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  background: linear-gradient(135deg, #e0e7ff 0%, #f0fdfa 100%);
+  min-height: 100vh;
+}
+
+nav {
+  background: linear-gradient(90deg, #2563eb 0%, #1e40af 100%);
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.15);
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+nav h1 {
+  letter-spacing: 2px;
+  text-shadow: 1px 2px 8px #1e40af33;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav a, nav button {
+  font-weight: 600;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  margin-left: 0.5rem;
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+nav a:hover, nav button:hover {
+  background: #fff;
+  color: #2563eb;
+  box-shadow: 0 2px 8px #2563eb33;
+}
+
+.login-bg {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e0e7ff 0%, #f0fdfa 100%);
+}
+
+.login-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(37,99,235,0.12);
+  border: 1px solid #e0e7ff;
+  width: 350px;
+  max-width: 90vw;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.login-card h2 {
+  color: #2563eb;
+  letter-spacing: 1px;
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.login-card label {
+  font-weight: 600;
+  color: #2563eb;
+  margin-bottom: 0.5rem;
+}
+
+.login-card input {
+  font-size: 1.1rem;
+  border-radius: 8px;
+  border: 1px solid #c7d2fe;
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  width: 100%;
+}
+
+.login-card input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 8px #2563eb44;
+  outline: none;
+}
+
+.login-card button {
+  background: linear-gradient(90deg, #2563eb 0%, #1e40af 100%);
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 2px 8px #2563eb33;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border: none;
+  padding: 1rem;
+  transition: background 0.2s, color 0.2s, border 0.2s;
+}
+
+.login-card button:hover {
+  background: #fff;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+}
+
+.dashboard, .training {
+  padding: 2rem;
+}
+
+.dashboard h2, .dashboard h3,
+.training h2 {
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .dashboard .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .training .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .dashboard .grid,
+  .training .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grid > div {
+  background: rgba(255,255,255,0.95);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px #2563eb22;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid #e0e7ff;
+  padding: 1.5rem;
+}
+
+.grid > div:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 8px 32px #2563eb33;
+  border-color: #2563eb;
+}
+
+h2, h3 {
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+@media (max-width: 600px) {
+  .dashboard, .training {
+    padding: 1rem;
+  }
+  .login-card {
+    padding: 1rem;
+  }
+}
+
+.alert-box {
+  background: #e2adad;
+  border: 2px solid #ee3520;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #86d42033;
+  padding: 1rem;
+  margin: 2rem auto;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.fire-alert {
+  background: #ffebee;
+  color: #7b593c;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 1px 4px #a2141422;
+}
+
+.flood-alert {
+  background: #dde4e8;
+  color: #177ce1;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 1px 4px #127de822;
+}
+
+.earthquake-alert {
+  background: #f1efda;
+  color: #efbd3e;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 1px 4px #f2bd3922;
+}
+
+.custom-marquee {
+  background: linear-gradient(90deg, #f6ec67 0%, #fff38e 100%);
+  color: #333;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 0.75rem 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px #fbc02d33;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 6px #fffde444;
+  margin-bottom: 1.5rem;
+}
